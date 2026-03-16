@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini Games Portal</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #f5f5f5; text-align: center; padding: 50px; }
+    h1 { color: #333; }
+    a { display: block; margin: 10px 0; font-size: 18px; color: #007bff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h1>🎮 Mini Games Portal 🎮</h1>
+  
+  <!-- Game Links -->
+  <a href="https://www.crazygames.com/game/slither-io" target="_blank">Slither.io</a>
+  <a href="https://www.crazygames.com/game/slope" target="_blank">Slope</a>
+  <a href="https://www.crazygames.com/game/agar-io" target="_blank">Agar.io</a>
+  <a href="https://www.crazygames.com/game/krunker-io" target="_blank">Krunker.io</a>
+  <a href="https://www.crazygames.com/game/bloons-tower-defense-5" target="_blank">Bloons TD 5</a>
+  <a href="https://www.crazygames.com/game/moto-x3m" target="_blank">Moto X3M</a>
+  <a href="https://www.crazygames.com/game/duck-life" target="_blank">Duck Life</a>
+  <a href="https://www.crazygames.com/game/fireboy-and-watergirl" target="_blank">Fireboy & Watergirl</a>
+  <a href="https://www.crazygames.com/game/shellshockersio" target="_blank">Shell Shockers</a>
+  <a href="https://www.crazygames.com/game/minecraft-classic" target="_blank">Minecraft Classic</a>
+
+  <!-- You can add more games like above -->
+  <!-- Total 50 games, just follow same pattern -->
+
+</body>
+</html>
